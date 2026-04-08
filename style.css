@@ -1,0 +1,580 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: rgb(255, 255, 255);
+    color: rgb(51, 51, 51);
+}
+
+header {
+    background: rgb(51, 51, 51);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    color: rgb(255, 255, 255);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: rgb(200, 200, 200);
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+    min-height: 60vh;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: rgb(51, 51, 51);
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: rgb(51, 51, 51);
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: rgb(51, 51, 51);
+}
+
+p {
+    margin-bottom: 0.5rem;
+    color: rgb(51, 51, 51);
+}
+
+/* ========== IMAGE STYLES ========== */
+
+/* Hero Image */
+.hero-image {
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+/* Feature Icons */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.feature-card {
+    background: rgb(248, 248, 248);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgb(221, 221, 221);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem auto;
+    border-radius: 50%;
+    overflow: hidden;
+    background: rgb(240, 240, 240);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Market Map */
+.market-map {
+    width: 100%;
+    max-height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.market-map img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* About Images */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.about-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.about-image-card {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.about-image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.about-image-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Partner Logos */
+.partner-logos {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.partner-logo {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: rgb(248, 248, 248);
+    padding: 0.5rem;
+}
+
+.partner-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* World Map Section */
+.world-map-section {
+    text-align: center;
+}
+
+.world-map {
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 1rem 0;
+}
+
+.world-map img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Office Cards */
+.office-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.office-card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.office-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.office-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.office-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Product Cards */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.product-card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.price {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0.8rem 0;
+    color: rgb(51, 51, 51);
+}
+
+/* Contact Page */
+.page-header {
+    background: rgb(240, 240, 240);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.contact-card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    text-align: center;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1rem auto;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.contact-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contact-detail {
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid rgb(238, 238, 238);
+    text-align: left;
+}
+
+.contact-detail:last-child {
+    border-bottom: none;
+}
+
+.contact-detail strong {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+/* Partner Images */
+.partner-images {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.partner-image {
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: rgb(248, 248, 248);
+    padding: 0.5rem;
+}
+
+.partner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: rgb(100, 100, 100);
+}
+
+button {
+    background: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100%;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: rgb(85, 85, 85);
+}
+
+/* Partners Card */
+.partners-card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 12px;
+    padding: 1.8rem;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.partner-list {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.partner-list li {
+    background: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.partner-list-text {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.partner-list-text li {
+    background: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: rgb(240, 240, 240);
+    padding: 3rem;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero .btn {
+    display: inline-block;
+    background: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 1rem;
+}
+
+.hero .btn:hover {
+    background: rgb(85, 85, 85);
+}
+
+/* Markets List */
+.markets ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    list-style: none;
+    margin-left: 0;
+}
+
+.markets li {
+    background: rgb(248, 248, 248);
+    padding: 0.8rem;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid rgb(221, 221, 221);
+}
+
+footer {
+    background: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    color: rgb(255, 255, 255);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero {
+        padding: 2rem;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .product-grid, .office-grid, .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .partner-list, .partner-list-text {
+        flex-direction: column;
+        gap: 0.8rem;
+        align-items: center;
+    }
+    
+    .partner-list li, .partner-list-text li {
+        width: 80%;
+    }
+    
+    .partner-logos, .partner-images {
+        gap: 1rem;
+    }
+}
